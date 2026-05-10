@@ -1,0 +1,53 @@
+:root {
+  --page-bg: #010f22;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-width: 1280px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px 0;
+  background:
+    radial-gradient(circle at 12% 14%, rgba(47, 108, 190, 0.3) 0%, rgba(2, 19, 39, 0) 42%),
+    radial-gradient(circle at 86% 82%, rgba(21, 80, 150, 0.24) 0%, rgba(2, 19, 39, 0) 48%),
+    var(--page-bg);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.desktop-stage {
+  width: 1024px;
+  height: 941px;
+  position: relative;
+}
+
+.clone-shell {
+  width: 100%;
+  height: 100%;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid rgba(109, 170, 255, 0.2);
+  box-shadow:
+    0 0 0 1px rgba(115, 174, 255, 0.08),
+    0 18px 54px rgba(1, 15, 40, 0.84),
+    0 0 36px rgba(24, 108, 214, 0.28);
+}
+
+.clone-image {
+  width: 1024px;
+  height: 941px;
+  display: block;
+  object-fit: cover;
+  user-select: none;
+}
